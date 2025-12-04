@@ -1,1 +1,2 @@
 Meu segundo teste com push, sem senha!
+Adicionando suporte para cores
